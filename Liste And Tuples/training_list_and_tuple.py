@@ -8,17 +8,14 @@
 
 # Additional Task
 
-# CRUD For List
+# CRUD For fruits
 
 fruits = []
 list = 0
+
 def type_fruit():   
     quantity_fruit = int(input("Type how many fruits you want add in your list: "))
     for number in range (1,quantity_fruit + 1): # repeat seven times, 1 to 7
         fruit = input(f"{number} - Type a Fruit: \t ").capitalize()
-        fruits.append(fruit)
-        
 
-type_fruit()
-
-print(fruits)
+    # CONSTRUIR UM TRATAMENTO DE ERRO PRA REPETIÇÃO        
