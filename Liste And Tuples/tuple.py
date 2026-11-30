@@ -22,4 +22,12 @@ print(tupla_divison)
 print(tupla_math.index(12)) # This is only the first 12 than appear in the tuple
 print(tupla_math.index(50))
 
-# How do I find all the indices where 12 appears in the tuple?
+# How do I find all the indices where 12 appears in the tuple ?
+
+index_tupla = []
+
+for index, value in enumerate(tupla_math):
+    if value == 12:
+        index_tupla.append(index)
+
+print(index_tupla)
