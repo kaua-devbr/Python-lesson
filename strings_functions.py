@@ -21,6 +21,6 @@ replaced = str.replace("r", "m")
 print(replaced) # Output: hammy
 
 print(f"{str} \n2{str}")
-print(f"{str}\t{str}")
+print(f"1 {str}\t{str}")
 print(f"{str}\t\'{str}")
 print(f"{str}\{str}")
