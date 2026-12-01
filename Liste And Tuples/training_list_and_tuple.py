@@ -18,4 +18,13 @@ def type_fruit():
     for number in range (1,quantity_fruit + 1): # repeat seven times, 1 to 7
         fruit = input(f"{number} - Type a Fruit: \t ").capitalize()
 
-    # CONSTRUIR UM TRATAMENTO DE ERRO PRA REPETIÇÃO        
+    # CONSTRUIR UM TRATAMENTO DE ERRO PRA REPETIÇÃO
+
+def delete_fruit():
+    while True:
+        remove_fruit = int(input("Type which fruit you want to delete: \t  "))
+        if remove_fruit in fruits:
+            confirm = input(f"Are you sure than want to remove \"{remove_fruit}\": [Y/N] \t")
+        else:
+            print(f"{remove_fruit} Not found")
+            
