@@ -17,14 +17,29 @@ def type_fruit():
     quantity_fruit = int(input("Type how many fruits you want add in your list: "))
     for number in range (1,quantity_fruit + 1): # repeat seven times, 1 to 7
         fruit = input(f"{number} - Type a Fruit: \t ").capitalize()
+        fruits.append(fruit)
 
     # CONSTRUIR UM TRATAMENTO DE ERRO PRA REPETIÇÃO
 
 def delete_fruit():
+    yes_answers = ("y","yes","yea")
+
+    if not fruits:
+            print("Your fruit list empty.")
+            return
+
     while True:
-        remove_fruit = int(input("Type which fruit you want to delete: \t  "))
-        if remove_fruit in fruits:
-            confirm = input(f"Are you sure than want to remove \"{remove_fruit}\": [Y/N] \t")
+         fruit = input("Which fruit you want to delete: \t").strip().capitalize()
+         if fruit not in fruits:
+              print(f"{fruit} was not found.")
+              question = input("Would you like to try again[Y/N] ")
+
         else:
-            print(f"{remove_fruit} Not found")
-            
+            question = input(f"")
+
+
+
+type_fruit()
+print(fruits)
+delete_fruit()
+print(fruits)
